@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clothing Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="ai_web.css" />
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <div class="hdr-wrap">
+      <div class="logo">shop<span>amp!</span></div>
+
+      <button class="menu-toggle" id="hamburger" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="hdr-list" id="navMenu">
+        <li class="hdr-item">
+          <a href="#" class="hdr-link">Home</a>
+        </li>
+        <li class="hdr-item" id="dropItem1">
+          <span class="hdr-link">Live Demo <i class="fa-solid fa-chevron-down"></i></span>
+          <ul class="dropdown">
+            <li><a href="#">Clothing Store</a></li>
+            <li><a href="#">Food Store</a></li>
+          </ul>
+        </li>
+        <li class="hdr-item" id="dropItem2">
+          <span class="hdr-link">Live Demo Blocks <i class="fa-solid fa-chevron-down"></i></span>
+          <ul class="dropdown">
+            <li><a href="#">Header</a></li>
+            <li><a href="#">Content</a></li>
+            <li><a href="#">Shop</a></li>
+            <li><a href="#">Slider</a></li>
+          </ul>
+        </li>
+        <li><button class="btn-cta">Buy Now</button></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-inner">
+      <div class="hero-body">
+        <h1>Clothing <br> Store</h1>
+        <p>Create website template</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section">
+    <div class="container">
+      <h2 class="section-title">About Us</h2>
+      <div class="about-row">
+
+        <div class="about-block">
+          <div class="about-img-box">
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1920&q=80" alt="Newest trends">
+          </div>
+          <span class="about-badge">Prices</span>
+          <h3>Best prices</h3>
+          <p>In our store, you would find the best prices in the city. Every month we provide our customers with discounts and sales on certain categories of goods.</p>
+          <a href="#" class="read-more">Learn more <i class="fa-solid fa-chevron-right"></i></a>
+        </div>
+
+        <div class="about-block">
+          <div class="about-img-box">
+            <img src="https://images.unsplash.com/photo-1479064555552-3ef4979f8908?auto=format&fit=crop&w=600&q=80" alt="Previous collections">
+          </div>
+          <span class="about-badge">Trends</span>
+          <h3>Newest trends</h3>
+          <p>We always follow trends and try to collect the latest and most fashionable clothes in our shop. We have magazines where you can check styles and colors.</p>
+          <a href="#" class="read-more">Learn more <i class="fa-solid fa-chevron-right"></i></a>
+        </div>
+
+        <div class="about-block">
+          <div class="about-img-box">
+            <img src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?auto=format&fit=crop&w=600&q=80" alt="Best prices">
+          </div>
+          <span class="about-badge">Collections</span>
+          <h3>Previous collections</h3>
+          <p>It's possible to buy the best pieces of clothes from previous collections with huge discounts. Every Saturday we provide our customers with sales.</p>
+          <a href="#" class="read-more">Learn more <i class="fa-solid fa-chevron-right"></i></a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SALE -->
+  <section class="sale">
+    <div class="sale-mask"></div>
+    <div class="sale-body">
+      <p>WE ARE GLAD TO SEE YOU</p>
+      <h2>SALE TO -70% LAST 2 DAYS</h2>
+      <button>SHOP NOW</button>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features section">
+    <div class="container feat-grid">
+      <div class="feat-left">
+        <span>FEATURES</span>
+        <h2>Features Our <br> Store</h2>
+      </div>
+      <div class="feat-right">
+        <div class="feat-item">
+          <i class="fa-solid fa-tag"></i>
+          <h3>Sale</h3>
+          <p>Check out our best sales and discounts.</p>
+        </div>
+        <div class="feat-item">
+          <i class="fa-solid fa-truck-fast"></i>
+          <h3>Delivery</h3>
+          <p>We provide delivery within 3 days.</p>
+        </div>
+        <div class="feat-item">
+          <i class="fa-regular fa-heart"></i>
+          <h3>Our Clients</h3>
+          <p>Our clients are always satisfied with our work.</p>
+        </div>
+        <div class="feat-item">
+          <i class="fa-regular fa-thumbs-up"></i>
+          <h3>Warranty</h3>
+          <p>You can bring back the clothes within 1 month.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="products section">
+    <div class="container">
+      <h2 class="section-title">Our Product</h2>
+      <div class="prod-grid">
+
+        <div class="prod-card">
+          <div class="prod-img-wrap">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=1200&auto=format&fit=crop" alt="Shirt">
+            <div class="prod-overlay">
+              <span class="prod-overlay-label">SHIRT</span>
+            </div>
+          </div>
+          <div class="prod-details">
+            <h3>SHIRT</h3>
+            <span>$ 69.99</span>
+          </div>
+        </div>
+
+        <div class="prod-card">
+          <div class="prod-img-wrap">
+            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=1200&auto=format&fit=crop" alt="Light Shirt">
+            <div class="prod-overlay">
+              <span class="prod-overlay-label">LIGHT SHIRT</span>
+            </div>
+          </div>
+          <div class="prod-details">
+            <h3>LIGHT SHIRT</h3>
+            <span>$ 89.99</span>
+          </div>
+        </div>
+
+        <div class="prod-card">
+          <div class="prod-img-wrap">
+            <img src="https://images.unsplash.com/photo-1504593811423-6dd665756598?q=80&w=1200&auto=format&fit=crop" alt="Jacket">
+            <div class="prod-overlay">
+              <span class="prod-overlay-label">JACKET</span>
+            </div>
+          </div>
+          <div class="prod-details">
+            <h3>JACKET</h3>
+            <span>$ 129.99</span>
+          </div>
+        </div>
+
+        <div class="prod-card">
+          <div class="prod-img-wrap">
+            <img src="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?q=80&w=1200&auto=format&fit=crop" alt="Denim Shirt">
+            <div class="prod-overlay">
+              <span class="prod-overlay-label">DENIM SHIRT</span>
+            </div>
+          </div>
+          <div class="prod-details">
+            <h3>DENIM SHIRT</h3>
+            <span>$ 179.99</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter">
+    <div class="container">
+      <h4>Be the first to know?</h4>
+      <div class="nl-top">
+        <p><strong>Subscribe Now</strong></p>
+        <p>* Invite a friend and get a discount - 10%</p>
+      </div>
+      <form class="nl-form">
+        <div class="nl-search">
+          <span class="nl-icon">🔍</span>
+          <input type="email" placeholder="Enter your email">
+        </div>
+        <button type="submit">SUBSCRIBE</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery section">
+    <div class="container gal-grid">
+
+      <div class="gal-item gal-span">
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=1200&auto=format&fit=crop" alt="Item 1">
+        <div class="gal-info gal-br">
+          <h4>Item 1</h4>
+          <h3>BUY NOW</h3>
+        </div>
+      </div>
+
+      <div class="gal-item gal-sm-1">
+        <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?q=80&w=1200&auto=format&fit=crop" alt="Item 2">
+        <div class="gal-info gal-tr">
+          <h4>Item 1</h4>
+          <h3>BUY NOW</h3>
+        </div>
+      </div>
+
+      <div class="gal-item gal-sm-2">
+        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1920&q=80" alt="Item 3">
+        <div class="gal-info gal-tr">
+          <h4>Item 2</h4>
+          <h3>BUY NOW</h3>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- LATEST NEWS -->
+  <section class="blog section">
+    <div class="container">
+      <h2 class="section-title">Latest News</h2>
+      <div class="blog-row">
+
+        <div class="blog-post">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=1200&auto=format&fit=crop" alt="Work Mode">
+          <div class="blog-body">
+            <h3>Work Mode</h3>
+            <a href="#" class="read-more">Learn more</a>
+          </div>
+        </div>
+
+        <div class="blog-post">
+          <img src="https://images.unsplash.com/photo-1521334884684-d80222895322?q=80&w=1200&auto=format&fit=crop" alt="New Collections">
+          <div class="blog-body">
+            <h3>New Collections</h3>
+            <a href="#" class="read-more">Learn More</a>
+          </div>
+        </div>
+
+        <div class="blog-post">
+          <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?q=80&w=1200&auto=format&fit=crop" alt="Our Stores">
+          <div class="blog-body">
+            <h3>Our Stores</h3>
+            <a href="#" class="read-more">Learn More</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- LAST COLLECTION -->
+  <section class="collection section">
+    <div class="container">
+      <div class="coll-head">
+        <h2 class="title-left">LAST COLLECTION</h2>
+        <a href="#" class="coll-more">LEARN MORE</a>
+      </div>
+      <div class="coll-grid">
+
+        <div class="coll-item ci-1">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=1200&auto=format&fit=crop" alt="Collection 1">
+          <div class="coll-overlay">
+            <div class="soc-group">
+              <a href="#" class="soc-btn"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" class="soc-btn"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="soc-btn"><i class="fab fa-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="coll-item ci-2">
+          <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?q=80&w=1200&auto=format&fit=crop" alt="Collection 2">
+          <div class="coll-overlay">
+            <div class="soc-group">
+              <a href="#" class="soc-btn"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" class="soc-btn"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="soc-btn"><i class="fab fa-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="coll-item ci-3">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=1200&auto=format&fit=crop" alt="Collection 3">
+          <div class="coll-overlay">
+            <div class="soc-group">
+              <a href="#" class="soc-btn"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" class="soc-btn"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="soc-btn"><i class="fab fa-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="coll-item ci-4">
+          <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1200&auto=format&fit=crop" alt="Collection 4">
+          <div class="coll-overlay">
+            <div class="soc-group">
+              <a href="#" class="soc-btn"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" class="soc-btn"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="soc-btn"><i class="fab fa-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="coll-item ci-5">
+          <img src="https://images.unsplash.com/photo-1504593811423-6dd665756598?q=80&w=1200&auto=format&fit=crop" alt="Collection 5">
+          <div class="coll-overlay">
+            <div class="soc-group">
+              <a href="#" class="soc-btn"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" class="soc-btn"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="soc-btn"><i class="fab fa-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="coll-item ci-6">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200&auto=format&fit=crop" alt="Collection 6">
+          <div class="coll-overlay">
+            <div class="soc-group">
+              <a href="#" class="soc-btn"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" class="soc-btn"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="soc-btn"><i class="fab fa-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <div class="review-bg">
+    <section class="testimonial">
+      <div class="review-wrap">
+        <h2 class="section-title">Testimonials</h2>
+        <div class="review-flex">
+
+          <button class="slide-btn slide-prev" type="button">&lsaquo;</button>
+
+          <div class="review-slider">
+            <div class="review-item active">
+              <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Markus Grecho">
+              <h3>Markus Grecho</h3>
+              <span>Clients</span>
+              <p>I'm constantly surprised by this place. The hand-crafted clothes are incredible as the customer service is above the same level. You need to go right here, not just for the selection and the curated clothing, yet because Lesley truly appreciates her consumers and wants to go that extra mile to ensure they're entirely pleased.</p>
+            </div>
+            <div class="review-item">
+              <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sarah Jenkins">
+              <h3>Sarah Jenkins</h3>
+              <span>Designer</span>
+              <p>The delivery was incredibly fast, and the packaging was premium. Material quality exceeded my expectations for the price. I highly recommend checking out their latest arrival section, it has some amazing minimalist designs!</p>
+            </div>
+            <div class="review-item">
+              <img src="https://randomuser.me/api/portraits/men/46.jpg" alt="Alex Rivera">
+              <h3>Alex Rivera</h3>
+              <span>Loyal Customer</span>
+              <p>Customer support helped me change my size before shipping within 5 minutes. Very helpful and polite behavior. Will definitely purchase again next month. Truly a wonderful clothing website template layout.</p>
+            </div>
+          </div>
+
+          <button class="slide-btn slide-next" type="button">&rsaquo;</button>
+
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- LOCATION -->
+  <section class="loc-section">
+    <div class="container">
+      <h2 class="section-title">Our location</h2>
+      <div class="loc-info">
+        <div class="loc-box">
+          <h3>Email</h3>
+          <p>company@mobirise.com</p>
+        </div>
+        <div class="loc-box">
+          <h3>Phone</h3>
+          <p>+573 1235 5324</p>
+        </div>
+      </div>
+      <div class="loc-grid">
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=1200&auto=format&fit=crop" alt="Store">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3021.938459298613!2d-73.989308!3d40.748817!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259af18f4b2d9%3A0x2c4b5f0f8b4f9c5!2s350%205th%20Ave%2C%20New%20York%2C%20NY%2010118!5e0!3m2!1sen!2s!4v1719757932900!5m2!1sen!2s"
+          allowfullscreen="" loading="lazy">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container ftr-grid">
+
+      <div>
+        <div class="ftr-logo">shop<span>amp!</span></div>
+        <p class="ftr-text">
+          Launched in 2012, the store uses a wide range of clothing to fit any kind of female's special sense of design. Our clothes and accessories are thoroughly curated to offer our consumers with the most up to date fashions.
+        </p>
+        <div class="ftr-socials">
+          <i class="fa-brands fa-facebook-f"></i>
+          <i class="fa-brands fa-instagram"></i>
+          <i class="fa-brands fa-twitter"></i>
+        </div>
+      </div>
+
+      <div>
+        <h3>News</h3>
+        <ul>
+          <li>Trends</li>
+          <li>Sales</li>
+          <li>Discounts</li>
+          <li>Best proposals</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Shop</h3>
+        <ul>
+          <li>Best jeans in town</li>
+          <li>New skirts collection</li>
+          <li>Tuesday discounts</li>
+          <li>Clothes for pregnant</li>
+        </ul>
+      </div>
+
+    </div>
+  </footer>
+
+  <div class="copyright">
+    &copy; Copyright 2026 Mobirise - Clothing Website Template - All Rights Reserved
+  </div>
+
+  <script>
+    // Testimonial slider
+    const slides = document.querySelectorAll(".review-item");
+    const prevBtn = document.querySelector(".slide-prev");
+    const nextBtn = document.querySelector(".slide-next");
+    let currentSlide = 0;
+
+    function showSlide(index) {
+      slides[currentSlide].classList.remove("active");
+      if (index >= slides.length) currentSlide = 0;
+      else if (index < 0) currentSlide = slides.length - 1;
+      else currentSlide = index;
+      slides[currentSlide].classList.add("active");
+    }
+
+    if (nextBtn) nextBtn.addEventListener("click", () => showSlide(currentSlide + 1));
+    if (prevBtn) prevBtn.addEventListener("click", () => showSlide(currentSlide - 1));
+
+    // Mobile hamburger menu
+    const hamburger = document.getElementById("hamburger");
+    const navMenu = document.getElementById("navMenu");
+    const dropItems = [document.getElementById("dropItem1"), document.getElementById("dropItem2")];
+
+    hamburger.addEventListener("click", () => {
+      hamburger.classList.toggle("open");
+      navMenu.classList.toggle("open");
+    });
+
+    // Mobile dropdown toggles
+    dropItems.forEach(item => {
+      if (!item) return;
+      item.querySelector(".hdr-link").addEventListener("click", () => {
+        if (window.innerWidth <= 768) {
+          item.classList.toggle("open");
+        }
+      });
+    });
+
+    // Close menu on outside click
+    document.addEventListener("click", (e) => {
+      if (!e.target.closest("header")) {
+        hamburger.classList.remove("open");
+        navMenu.classList.remove("open");
+      }
+    });
+  </script>
+
+</body>
+</html>
